@@ -1,0 +1,33 @@
+/* The paper color, ink, and link blue of a lesson page, so the guides sit
+   beside the rest of canonlearning.ai. */
+.light, html:not(.js) {
+  --bg: #fdfcf9;
+  --fg: #1c1b19;
+  --sidebar-bg: #f4f1ea;
+  --sidebar-fg: #1c1b19;
+  --sidebar-non-existant: #6b675f;
+  --sidebar-active: #1f4e8c;
+  --sidebar-spacer: #d9d5cc;
+  --links: #1f4e8c;
+  --inline-code-color: #1c1b19;
+  --icons: #6b675f;
+  --icons-hover: #1c1b19;
+  --quote-bg: #f4f1ea;
+  --quote-border: #d9d5cc;
+  --table-border-color: #d9d5cc;
+  --table-header-bg: #f4f1ea;
+  --table-alternate-bg: #fdfcf9;
+  --searchbar-border-color: #d9d5cc;
+  --searchbar-bg: #fdfcf9;
+}
+
+/* Code sits on the tan of a lesson's figures. */
+.light .hljs,
+.light code {
+  background: #f4f1ea;
+}
+
+/* The site has one look, so the picker of other themes is hidden. */
+#mdbook-theme-toggle {
+  display: none;
+}

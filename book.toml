@@ -1,0 +1,17 @@
+# The guides at canonlearning.ai/docs, built with mdBook.
+#   mdbook serve     previews at http://localhost:3000
+#   mdbook build     writes the site to book/
+
+[book]
+title = "Canon Learning Docs"
+description = "How to make, change, and contribute to a Canon Learning course."
+language = "en"
+src = "src"
+
+[output.html]
+site-url = "/docs/"
+default-theme = "light"
+preferred-dark-theme = "light"
+additional-css = ["theme/canon.css"]
+git-repository-url = "https://github.com/canonlearning/docs"
+edit-url-template = "https://github.com/canonlearning/docs/edit/main/{path}"
