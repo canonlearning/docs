@@ -1,7 +1,7 @@
 # Canon Learning Docs
 
-The guides at [canonlearning.ai/docs](https://canonlearning.ai/docs/): how to
-set up a computer for writing a [Canon Learning](https://canonlearning.ai)
+The guides at [canonlearning.io/docs](https://canonlearning.io/docs/): how to
+set up a computer for writing a [Canon Learning](https://canonlearning.io)
 course, and how to make, change, and contribute to one.
 
 Each page is a Markdown file in `src/`, and `src/SUMMARY.md` lists them in

@@ -1,5 +1,5 @@
 /* The paper color, ink, and link blue of a lesson page, so the guides sit
-   beside the rest of canonlearning.ai. */
+   beside the rest of canonlearning.io. */
 .light, html:not(.js) {
   --bg: #fdfcf9;
   --fg: #1c1b19;

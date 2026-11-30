@@ -7,7 +7,7 @@ take a copy and edit it. You can do all of it on github.com without
 installing anything.
 
 Say you want to change a sentence in
-[Probability 1](https://canonlearning.ai/probability-1/). Go to
+[Probability 1](https://canonlearning.io/probability-1/). Go to
 [its repository](https://github.com/canonlearning/probability-1) and press
 Fork. That gives you a full copy under your own account, and nothing you do
 to it touches the original.
